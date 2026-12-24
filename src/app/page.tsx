@@ -157,8 +157,8 @@ export default function HomePage() {
                 <dl className="contact">
                   <dt>Contact</dt>
                   <dd>
-                    <a id="contact" className="mono" href="#about">
-                      bluek97@bluedove.co.kr
+                    <a id="contact" className="mono" href="https://proj.pe.kr/#contact" target="_blank" rel="noopener">
+                      me
                     </a>
                   </dd>
                 </dl>

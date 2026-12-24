@@ -5,8 +5,11 @@
   "description": "Bluedove's Developer Playground — Next.js 정적 빌드(out/)로 Apache 웹호스팅에 배포",
   "scripts": {
     "dev": "next dev",
+    "dev:local": "node scripts/with-fonts.mjs local dev",
     "build": "next build",
     "postbuild": "node scripts/postbuild.mjs",
+    "build:cdn": "node scripts/with-fonts.mjs cdn build",
+    "build:local": "node scripts/with-fonts.mjs local build",
     "start": "node scripts/serve.mjs",
     "typecheck": "tsc --noEmit"
   },

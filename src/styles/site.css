@@ -3,16 +3,9 @@
    design.md 토큰 기반 공통 스타일 (빌드 없음, 순수 CSS)
    ========================================================= */
 
-/* ---------- Fonts (self-hosted) ---------- */
-@font-face { font-family: "MaruBuri"; src: url("/fonts/MaruBuri-Light.woff2") format("woff2"); font-weight: 300; font-style: normal; font-display: swap; }
-@font-face { font-family: "MaruBuri"; src: url("/fonts/MaruBuri-Regular.woff2") format("woff2"); font-weight: 400; font-style: normal; font-display: swap; }
-@font-face { font-family: "MaruBuri"; src: url("/fonts/MaruBuri-SemiBold.woff2") format("woff2"); font-weight: 600; font-style: normal; font-display: swap; }
-@font-face { font-family: "MaruBuri"; src: url("/fonts/MaruBuri-Bold.woff2") format("woff2"); font-weight: 700; font-style: normal; font-display: swap; }
-@font-face { font-family: "Gowun Batang"; src: url("/fonts/GowunBatang-Regular.woff2") format("woff2"); font-weight: 400; font-style: normal; font-display: swap; }
-@font-face { font-family: "Gowun Batang"; src: url("/fonts/GowunBatang-Bold.woff2") format("woff2"); font-weight: 700; font-style: normal; font-display: swap; }
-@font-face { font-family: "IBM Plex Mono"; src: url("/fonts/IBMPlexMono-400.woff2") format("woff2"); font-weight: 400; font-style: normal; font-display: swap; }
-@font-face { font-family: "IBM Plex Mono"; src: url("/fonts/IBMPlexMono-500.woff2") format("woff2"); font-weight: 500; font-style: normal; font-display: swap; }
-@font-face { font-family: "IBM Plex Mono"; src: url("/fonts/IBMPlexMono-600.woff2") format("woff2"); font-weight: 600; font-style: normal; font-display: swap; }
+/* ---------- Fonts ----------
+   @font-face 는 빌드 방식에 따라 fonts-local.css 또는 fonts-cdn.css 에 있다 (next.config.ts 의 FONT_SOURCE).
+   ------------------------------ */
 
 /* ---------- Tokens ---------- */
 :root {

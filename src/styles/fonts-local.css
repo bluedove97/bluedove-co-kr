@@ -1,0 +1,15 @@
+/* =========================================================
+   폰트 — 로컬(셀프 호스팅) 빌드용   npm run build:local
+   public/fonts/ 의 woff2 를 사용한다.
+   next.config.ts 의 FONT_SOURCE 가 'local' 일 때 '@/styles/fonts.css' 가 이 파일로 연결된다.
+   (CDN 빌드용은 fonts-cdn.css — 두 파일의 font-family 이름 · 굵기를 같게 유지할 것)
+   ========================================================= */
+@font-face { font-family: "MaruBuri"; src: url("/fonts/MaruBuri-Light.woff2") format("woff2"); font-weight: 300; font-style: normal; font-display: swap; }
+@font-face { font-family: "MaruBuri"; src: url("/fonts/MaruBuri-Regular.woff2") format("woff2"); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "MaruBuri"; src: url("/fonts/MaruBuri-SemiBold.woff2") format("woff2"); font-weight: 600; font-style: normal; font-display: swap; }
+@font-face { font-family: "MaruBuri"; src: url("/fonts/MaruBuri-Bold.woff2") format("woff2"); font-weight: 700; font-style: normal; font-display: swap; }
+@font-face { font-family: "Gowun Batang"; src: url("/fonts/GowunBatang-Regular.woff2") format("woff2"); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "Gowun Batang"; src: url("/fonts/GowunBatang-Bold.woff2") format("woff2"); font-weight: 700; font-style: normal; font-display: swap; }
+@font-face { font-family: "IBM Plex Mono"; src: url("/fonts/IBMPlexMono-400.woff2") format("woff2"); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "IBM Plex Mono"; src: url("/fonts/IBMPlexMono-500.woff2") format("woff2"); font-weight: 500; font-style: normal; font-display: swap; }
+@font-face { font-family: "IBM Plex Mono"; src: url("/fonts/IBMPlexMono-600.woff2") format("woff2"); font-weight: 600; font-style: normal; font-display: swap; }

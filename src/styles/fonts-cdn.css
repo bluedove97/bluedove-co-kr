@@ -1,0 +1,29 @@
+/* =========================================================
+   폰트 — CDN 빌드용 (기본값)   npm run build / npm run build:cdn
+   - 마루부리: 네이버 한글 CDN (hangeul.pstatic.net) 의 웹폰트 파일
+     네이버 배포 CSS 는 굵기마다 family 이름이 달라서(MaruBuriBold …) 쓰지 않고,
+     파일만 가져와 "MaruBuri" 하나의 이름에 굵기별로 선언한다.
+   - 고운바탕 · IBM Plex Mono: Google Fonts — layout.tsx 의 <link rel="stylesheet"> 로 불러온다
+     (Google CSS 는 브라우저별로 내용이 달라 복사하지 않는다)
+   next.config.ts 의 FONT_SOURCE 가 'cdn' 일 때 '@/styles/fonts.css' 가 이 파일로 연결된다.
+   ========================================================= */
+@font-face {
+  font-family: "MaruBuri"; font-weight: 300; font-style: normal; font-display: swap;
+  src: url("https://hangeul.pstatic.net/hangeul_static/webfont/MaruBuri/MaruBuri-Light.woff2") format("woff2"),
+       url("https://hangeul.pstatic.net/hangeul_static/webfont/MaruBuri/MaruBuri-Light.woff") format("woff");
+}
+@font-face {
+  font-family: "MaruBuri"; font-weight: 400; font-style: normal; font-display: swap;
+  src: url("https://hangeul.pstatic.net/hangeul_static/webfont/MaruBuri/MaruBuri-Regular.woff2") format("woff2"),
+       url("https://hangeul.pstatic.net/hangeul_static/webfont/MaruBuri/MaruBuri-Regular.woff") format("woff");
+}
+@font-face {
+  font-family: "MaruBuri"; font-weight: 600; font-style: normal; font-display: swap;
+  src: url("https://hangeul.pstatic.net/hangeul_static/webfont/MaruBuri/MaruBuri-SemiBold.woff2") format("woff2"),
+       url("https://hangeul.pstatic.net/hangeul_static/webfont/MaruBuri/MaruBuri-SemiBold.woff") format("woff");
+}
+@font-face {
+  font-family: "MaruBuri"; font-weight: 700; font-style: normal; font-display: swap;
+  src: url("https://hangeul.pstatic.net/hangeul_static/webfont/MaruBuri/MaruBuri-Bold.woff2") format("woff2"),
+       url("https://hangeul.pstatic.net/hangeul_static/webfont/MaruBuri/MaruBuri-Bold.woff") format("woff");
+}
