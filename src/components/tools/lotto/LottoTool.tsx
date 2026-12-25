@@ -275,7 +275,7 @@ export default function LottoTool() {
         <div className="lt-buy surface-white">
           <div className="field">
             <label className="label" htmlFor="lt-amount">
-              구매 금액 <span className="hint">(1게임 1,000원)</span>
+              구매 금액 <span className="hint">(1게임 1,000원) 진짜 돈 아님!</span>
             </label>
             <div className="lt-amount-row">
               <div className="unit-input lt-amount">
@@ -316,7 +316,7 @@ export default function LottoTool() {
                   {amount % PRICE ? ` · ${won(amount % PRICE)}원은 남습니다` : ''} · 약 {((games * TICK_MS) / 1000).toFixed(1)}초
                 </>
               ) : (
-                '1,000원 이상 넣으면 구매할 수 있습니다.'
+                '1,000원 이상 적으면 게임을 시작 할 수 있습니다.'
               )}
             </p>
             <div className="btn-row">

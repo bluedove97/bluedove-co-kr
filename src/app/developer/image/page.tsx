@@ -50,7 +50,7 @@ export default function Page() {
   return (
     <ToolLayout
       page={PAGE}
-      heroDesc={<>JPG, PNG, WebP 이미지의 용량을 줄이고 포맷을 바꿉니다. 이미지는 서버로 업로드되지 않고 브라우저의 Canvas API와 Web Worker로만 처리합니다.</>}
+      heroDesc={<>JPG, PNG, WebP 이미지의 용량을 줄이고 포맷을 바꿉니다. <br/>이미지는 서버로 업로드되지 않고 브라우저의 Canvas API와 Web Worker로만 처리합니다.</>}
       guide={<Guide />}
     >
       <ImageTool />

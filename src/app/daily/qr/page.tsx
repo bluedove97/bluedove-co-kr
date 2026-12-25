@@ -57,7 +57,7 @@ export default function Page() {
   return (
     <ToolLayout
       page={PAGE}
-      heroDesc={<>링크, Wi-Fi 접속 정보, 명함 연락처, 전화·문자·이메일을 QR 코드로 만듭니다. 크기와 색상을 바꿔 PNG·SVG로 내려받을 수 있고, 입력한 내용은 서버로 전송되지 않습니다.</>}
+      heroDesc={<>링크, Wi-Fi 접속 정보, 명함 연락처, 전화·문자·이메일을 QR 코드로 만듭니다. <br/>크기와 색상을 바꿔 PNG·SVG로 내려받을 수 있고, 입력한 내용은 서버로 전송되지 않습니다.</>}
       guide={<Guide />}
     >
       <QrTool />

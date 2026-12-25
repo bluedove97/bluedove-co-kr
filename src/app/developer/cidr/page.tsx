@@ -37,7 +37,7 @@ export default function Page() {
   return (
     <ToolLayout
       page={PAGE}
-      heroDesc={<>IPv4 CIDR의 네트워크 주소, 호스트 범위, 서브넷 마스크를 계산합니다. 서브넷 분할과 IP 범위 변환, 포함 여부 확인도 할 수 있습니다.</>}
+      heroDesc={<>IPv4 CIDR의 네트워크 주소, 호스트 범위, 서브넷 마스크를 계산합니다. <br/>서브넷 분할과 IP 범위 변환, 포함 여부 확인도 할 수 있습니다.</>}
       guide={<Guide />}
     >
       <CidrTool />

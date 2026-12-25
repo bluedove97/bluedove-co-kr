@@ -49,7 +49,7 @@ export default function Page() {
   return (
     <ToolLayout
       page={PAGE}
-      heroDesc={<>Unix 타임스탬프(초·밀리초)를 날짜와 시각으로, 날짜를 타임스탬프로 바꿉니다. 한국 시간(KST), UTC, ISO 8601을 한 번에 볼 수 있습니다.</>}
+      heroDesc={<>Unix 타임스탬프(초·밀리초)를 날짜와 시각으로, 날짜를 타임스탬프로 바꿉니다. <br/>한국 시간(KST), UTC, ISO 8601을 한 번에 볼 수 있습니다.</>}
       guide={<Guide />}
     >
       <TimestampTool />

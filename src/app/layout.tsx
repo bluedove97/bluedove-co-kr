@@ -12,11 +12,9 @@ import '@/styles/tools.css';
 import '@/styles/home.css';
 import '@/styles/browser.css';
 import '@/styles/webgl.css';
-import '@/styles/font-gowun.css'; // 작은 글씨 → 고운바탕. font-family 를 덮어쓰므로 반드시 마지막에 import
 
 /** 폰트 소스 — next.config.ts 의 env 로 빌드 시점에 고정 ('cdn' 기본, 'local') */
 const FONT_SOURCE = process.env.FONT_SOURCE === 'local' ? 'local' : 'cdn';
-const MARUBURI_CDN_REGULAR = 'https://hangeul.pstatic.net/hangeul_static/webfont/MaruBuri/MaruBuri-Regular.woff2';
 const GOOGLE_FONTS_CSS =
   'https://fonts.googleapis.com/css2?family=Gowun+Batang:wght@400;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap';
 
@@ -41,13 +39,11 @@ export default function RootLayout({ children }: { children: ReactNode }) {
     <html lang="ko" className={ADSENSE_ACTIVE ? 'ads-enabled' : undefined}>
       <head>
         {FONT_SOURCE === 'local' ? (
-          <link rel="preload" href="/fonts/MaruBuri-Regular.woff2" as="font" type="font/woff2" crossOrigin="anonymous" />
+          <link rel="preload" href="/fonts/GowunBatang-Regular.woff2" as="font" type="font/woff2" crossOrigin="anonymous" />
         ) : (
           <>
-            <link rel="preconnect" href="https://hangeul.pstatic.net" crossOrigin="anonymous" />
             <link rel="preconnect" href="https://fonts.googleapis.com" />
             <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="anonymous" />
-            <link rel="preload" href={MARUBURI_CDN_REGULAR} as="font" type="font/woff2" crossOrigin="anonymous" />
             <link rel="stylesheet" href={GOOGLE_FONTS_CSS} />
           </>
         )}

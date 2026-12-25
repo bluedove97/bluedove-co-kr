@@ -50,7 +50,7 @@ export default function Page() {
   return (
     <ToolLayout
       page={PAGE}
-      heroDesc={<>두 텍스트에서 바뀐 줄을 찾아 보여 줍니다(Diff). 줄을 정렬하거나 중복을 지우고 글자 수와 바이트 수도 셉니다.</>}
+      heroDesc={<>두 텍스트에서 바뀐 줄을 찾아 차이점을 비교할 수 있습니다(Diff). <br/>줄을 정렬하거나 중복을 지울 수 있습니다. <br/> 글자 수와 바이트 수를 계산합니다. </>}
       guide={<Guide />}
     >
       <DiffTool />

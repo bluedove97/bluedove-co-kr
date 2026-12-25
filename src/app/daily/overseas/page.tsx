@@ -50,7 +50,7 @@ export default function Page() {
   return (
     <ToolLayout
       page={PAGE}
-      heroDesc={<>지금 한국 시간과 세계 주요 도시의 현재 시각, 시차를 한눈에 봅니다. 한국 시간 기준으로 특정 시각이 현지에서 몇 시인지도 계산합니다.</>}
+      heroDesc={<>지금 한국 시간과 세계 주요 도시의 현재 시각, 시차를 한눈에 봅니다. <br/>한국 시간 기준으로 현지에서 몇 시인지도 계산할 수 있습니다.</>}
       guide={<Guide />}
     >
       <OverseasTool />

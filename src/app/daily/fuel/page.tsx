@@ -49,7 +49,7 @@ export default function Page() {
   return (
     <ToolLayout
       page={PAGE}
-      heroDesc={<>주행거리와 주유량으로 내 차의 실제 연비(km/L)를 계산하고 주유 금액과 유가로 1원·1만 원당 몇 km를 달렸는지, km당 연료비는 얼마인지 알려 줍니다.</>}
+      heroDesc={<>주행거리와 주유량으로 내 차의 실제 연비(km/L)를 계산하고 <br/>주유 금액과 유가로 천원·만원당 몇 km를 달렸는지, km당 연료비는 얼마인지 알려 줍니다.</>}
       guide={<Guide />}
     >
       <FuelTool />

@@ -48,7 +48,7 @@ export default function Page() {
   return (
     <ToolLayout
       page={PAGE}
-      heroDesc={<>한글이나 특수문자가 들어간 값을 퍼센트 인코딩하고 인코딩된 URL을 읽을 수 있게 되돌립니다. URL을 넣으면 도메인, 경로, 쿼리 파라미터로 나눠 보여 줍니다.</>}
+      heroDesc={<>한글이나 특수문자가 들어간 값을 퍼센트 인코딩하고 인코딩된 URL을 읽을 수 있게 되돌립니다.<br/>URL을 넣으면 도메인, 경로, 쿼리 파라미터로 나눠 보여 줍니다.</>}
       guide={<Guide />}
     >
       <UrlTool />

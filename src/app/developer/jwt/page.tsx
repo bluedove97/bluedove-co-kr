@@ -50,7 +50,7 @@ export default function Page() {
   return (
     <ToolLayout
       page={PAGE}
-      heroDesc={<>JWT를 붙여넣으면 Header와 Payload를 풀어 보여 주고 exp·iat·nbf를 날짜로 바꿔 만료 여부를 알려 줍니다. 비밀키나 공개키를 넣으면 서명도 검증합니다.</>}
+      heroDesc={<>JWT를 붙여넣으면 Header와 Payload를 풀어 보여 주고 exp·iat·nbf를 날짜로 바꿔 만료 여부를 알려 줍니다.<br/>비밀키나 공개키를 넣으면 서명도 검증합니다.</>}
       guide={<Guide />}
     >
       <JwtTool />

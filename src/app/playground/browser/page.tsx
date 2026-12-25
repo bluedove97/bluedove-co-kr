@@ -48,7 +48,7 @@ export default function Page() {
   return (
     <ToolLayout
       page={PAGE}
-      heroDesc={<>시작하기를 누르면 어항의 물고기가 0.1초마다 한 마리씩 늘어나며 브라우저가 얼마나 버티는지 봅니다. FPS가 20 아래로 떨어진 채 10초가 지나면 그때의 물고기 수가 최종 점수가 됩니다.</>}
+      heroDesc={<>시작하기를 누르면 어항의 물고기가 0.1초마다 한 마리씩 늘어나며 브라우저가 얼마나 버티는지 봅니다. <br/>FPS가 20 아래로 떨어진 채 10초가 지나면 그때의 물고기 수가 최종 점수가 됩니다.</>}
       guide={<Guide />}
     >
       <BrowserTool />

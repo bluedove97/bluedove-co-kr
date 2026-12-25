@@ -49,7 +49,7 @@ export default function Page() {
   return (
     <ToolLayout
       page={PAGE}
-      heroDesc={<>생년월일을 넣으면 오늘(또는 원하는 기준일) 기준 만 나이와 연 나이, 띠를 계산합니다. 다음 생일까지 남은 날도 알려 줍니다.</>}
+      heroDesc={<>생년월일을 넣으면 오늘(또는 원하는 기준일) 기준 만 나이와 연 나이, 띠를 계산합니다. <br/>다음 생일까지 남은 날 계산도 가능합니다.</>}
       guide={<Guide />}
     >
       <AgeTool />

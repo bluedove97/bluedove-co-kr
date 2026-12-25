@@ -2,7 +2,7 @@ import type { NextConfig } from 'next';
 
 /**
  * 폰트 소스 — 빌드할 때 정한다 (기본값 cdn)
- * - cdn  : 마루부리 = 네이버 한글 CDN, 고운바탕 · IBM Plex Mono = Google Fonts   (npm run build / build:cdn)
+ * - cdn  : 고운바탕 · IBM Plex Mono = Google Fonts   (npm run build / build:cdn)
  * - local: public/fonts/ 의 woff2 셀프 호스팅                                    (npm run build:local)
  * '@/styles/fonts.css' 를 import 하면 fonts-cdn.css / fonts-local.css 중 하나로 연결되고,
  * layout.tsx 는 process.env.FONT_SOURCE 로 <link>(preconnect · Google Fonts · preload) 를 고른다.

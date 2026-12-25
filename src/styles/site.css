@@ -48,7 +48,7 @@
   --diff-del-ink: #8f1010;
 
   /* type */
-  --font-base: "MaruBuri", "Noto Serif KR", "Nanum Myeongjo", "AppleMyungjo", serif;
+  --font-base: "Gowun Batang", "Noto Serif KR", "Nanum Myeongjo", "AppleMyungjo", serif;
   --font-mono: "IBM Plex Mono", "D2Coding", ui-monospace, "SFMono-Regular", Consolas, monospace;
 
   /* radius */
@@ -192,7 +192,7 @@ ul, ol { margin: 0; padding: 0; }
 .hero-band .wrap { padding-top: var(--s-2xl); padding-bottom: var(--s-2xl); }
 .hero-kicker { font-family: var(--font-mono); font-size: 13px; font-weight: 500; color: #b8d4ff; margin-bottom: 10px; }
 .hero-title { color: var(--on-primary); font-size: 36px; font-weight: 600; line-height: 1.1; }
-.hero-desc { margin-top: 12px; max-width: 720px; font-size: 18px; line-height: 1.55; color: #e3eeff; }
+.hero-desc { margin-top: 12px; font-size: 18px; line-height: 1.55; color: #e3eeff; }
 .hero-badges { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 16px; }
 .hero-badge { display: inline-flex; align-items: center; gap: 6px; padding: 4px 10px; border-radius: var(--r-sm); background: rgba(255, 255, 255, .12); color: #fff; font-size: 13px; }
 .hero-badge svg { width: 14px; height: 14px; }
