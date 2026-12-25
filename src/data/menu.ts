@@ -44,6 +44,7 @@ export const MENU: MenuGroup[] = [
       { href: '/developer/uuid/', slug: 'uuid', icon: 'ID', label: 'UUID Generator', title: 'UUID Generator', cardDesc: 'UUID v4 1~100개 한 번에, 하이픈 제거', relatedDesc: 'UUID v4 대량 생성' },
       { href: '/developer/image/', slug: 'image', icon: 'IMG', label: '이미지 압축 · 변환', title: '이미지 압축 · 변환 도구', cardDesc: 'JPG·PNG·WebP, 업로드 없이 압축', relatedDesc: 'JPG·PNG·WebP 압축' },
       { href: '/developer/diff/', slug: 'diff', icon: 'DIF', label: '텍스트 비교 · 변환', title: '텍스트 비교 · 변환 도구', cardDesc: 'Diff, 줄 정렬, 글자 수 세기', relatedDesc: 'Diff·줄 정렬·글자 수' },
+      { href: '/developer/cidr/', slug: 'cidr', icon: '/24', label: 'CIDR 계산기', title: 'CIDR 계산기', cardDesc: 'IPv4 대역·서브넷 마스크 계산, 서브넷 분할', relatedDesc: 'IPv4 서브넷·IP 범위 계산' },
     ],
   },
   {
