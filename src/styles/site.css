@@ -226,10 +226,10 @@ ul, ol { margin: 0; padding: 0; }
 .btn-outline:active { background: #d8efff; }
 .btn-outline:disabled { background: var(--canvas); color: #9aa5b1; border-color: #c9d1d9; }
 
-.btn-ghost { background: transparent; color: var(--ink-nav); border-color: transparent; }
-.btn-ghost:hover { background: var(--band); color: var(--ink); }
-.btn-ghost:active { background: #dfe2e5; }
-.btn-ghost:disabled { background: transparent; color: #9aa5b1; }
+.btn-ghost { background: transparent; color: var(--ink-nav); border: 1px dashed #8795a4; }
+.btn-ghost:hover { background: var(--band); color: var(--ink); border-color: var(--hairline); }
+.btn-ghost:active { background: #dfe2e5; border-color: var(--ink-nav); }
+.btn-ghost:disabled { background: transparent; color: #9aa5b1; border-color: #c9d1d9; }
 
 .btn-on-dark { background: var(--canvas); color: var(--primary-deep); }
 .btn-on-dark:hover { background: var(--band-blue); color: var(--primary-deep); }
@@ -391,7 +391,6 @@ ul, ol { margin: 0; padding: 0; }
 .dropzone strong { color: var(--ink); font-size: 18px; }
 
 /* ---------- Content (SEO guide sections) ---------- */
-.prose > * { max-width: 760px; }
 .wrap.prose { max-width: var(--content-max); }
 .prose h2 { font-size: 24px; font-weight: 600; margin: 0 0 12px; }
 .prose h3 { font-size: 19px; font-weight: 600; margin: 28px 0 8px; }
